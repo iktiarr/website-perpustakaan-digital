@@ -661,7 +661,6 @@
   var terbuka = false; try { terbuka = sessionStorage.getItem(KUNCI + '-buka') === '1'; } catch (e) {}
   if (DEMO || terbuka) masuk(); else tampilPin();
   if (DEMO) document.documentElement.classList.add('demo');
-  if ('serviceWorker' in navigator && location.protocol !== 'file:') navigator.serviceWorker.register('sw.js').catch(function () {});
 
   // kait untuk pengujian
   window.__perpus = { data: function () { return D; }, catatPinjam: catatPinjam, kembalikan: kembalikan, imporCSV: imporCSV, parseCSV: parseCSV, laporan: laporan, barcode: barcode, dataPublik: dataPublik, tema: terapkanTema, tersedia: tersedia, buka: buka };

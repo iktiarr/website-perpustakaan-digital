@@ -54,5 +54,4 @@
     if (t.utama) st.setProperty('--tema-utama', t.utama); if (t.aksen) st.setProperty('--tema-aksen', t.aksen);
     if (t.mode) document.documentElement.setAttribute('data-mode', t.mode === 'auto' ? (matchMedia('(prefers-color-scheme: dark)').matches ? 'gelap' : 'terang') : t.mode);
   });
-  if ('serviceWorker' in navigator && location.protocol !== 'file:') navigator.serviceWorker.register('sw.js').catch(function () {});
 })();
